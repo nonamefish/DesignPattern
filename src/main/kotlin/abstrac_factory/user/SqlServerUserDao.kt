@@ -1,6 +1,6 @@
 package abstrac_factory.user
 
-import abstrac_factory.logger
+import logger
 
 class SqlServerUserDao : IUserDao {
     override fun insert(user: User) {

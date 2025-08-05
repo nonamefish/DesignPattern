@@ -6,8 +6,6 @@ import mu.KotlinLogging
 import abstrac_factory.user.User
 
 
-val logger = KotlinLogging.logger {}
-
 fun main() {
     /** By Abstract Factory*/
     val factory = SqlServerFactory()

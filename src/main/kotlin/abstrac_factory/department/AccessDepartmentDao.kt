@@ -1,6 +1,6 @@
 package abstrac_factory.department
 
-import abstrac_factory.logger
+import logger
 
 class AccessDepartmentDao : IDepartmentDao {
     override fun insert(department: Department) {
