@@ -25,4 +25,6 @@ object DataAccess {
         return clazz.getDeclaredConstructor().newInstance() as IDepartmentDao
     }
 
+    // creat..dao
+
 }
